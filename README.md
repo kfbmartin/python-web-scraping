@@ -153,10 +153,10 @@ before launching the dashboard.
 ## Dashboard Screenshot
 
 ### Global Weather Dashboard and Summary Metrics
-![Global Weather Dashboard](Global_Weather_Dashboard_Data.webp)
+![Global Weather Dashboard](Global_Weather_Dashboard_Data.png)
 
 ### Top 10 Hottest Cities and Temperature Distribution
-![Temperature Bar and Pie Charts](Temperature_Bar_Pie_Chart.webp)
+![Temperature Bar and Pie Charts](Temperature_Bar_Pie_Chart.png)
 
 ### Temperature vs. Wind Speed
-![Temperature and Wind Speed Scatter Plot](Weather_Scatter_Plot_Chart.webp)
+![Temperature and Wind Speed Scatter Plot](Weather_Scatter_Plot_Chart.png)
