@@ -11,7 +11,7 @@ print(df.shape)
 print(df.isnull().sum())
 print(df.duplicated().sum())
 
-# Remove leading and trailing whitespance from all columns
+# Remove leading and trailing whitespace from all columns
 for column in df.columns:
     df[column] = df[column].str.strip()
 
